@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign Up - CallDesk</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="brand" href="index.html">
+        <img src="images/logo.svg" alt="CallDesk logo" />
+      </a>
+      <button class="nav-toggle" aria-label="Menu">&#9776;</button>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="features.html">Features</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact Us</a>
+        <a class="btn btn-outline btn-sm" href="login.html">Login</a>
+        <a class="btn btn-sm active" href="signup.html">Sign Up</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="form-card">
+    <h2>Create your business account</h2>
+    <p style="text-align:center;color:#64748b">Standard plan: PKR 6,000 / month</p>
+    <div id="signupMsg" class="msg"></div>
+    <form id="signupForm" novalidate>
+      <div class="field"><label for="bname">Business name *</label><input id="bname" type="text" required /></div>
+      <div class="field"><label for="oname">Your name (owner / supervisor) *</label><input id="oname" type="text" required /></div>
+      <div class="field"><label for="oemail">Email *</label><input id="oemail" type="email" required /></div>
+      <div class="field"><label for="opass">Password * (min 6 characters)</label><input id="opass" type="password" required /></div>
+      <div class="field"><label for="opass2">Confirm password *</label><input id="opass2" type="password" required /></div>
+      <button class="btn btn-block" type="submit">Create Account</button>
+    </form>
+    <p style="text-align:center;margin-top:16px">Already have an account? <a href="login.html">Login</a></p>
+  </div>
+
+  <script src="js/db.js"></script>
+  <script src="js/signup.js"></script>
+</body>
+</html>

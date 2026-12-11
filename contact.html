@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us - CallDesk</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="brand" href="index.html">
+        <img src="images/logo.svg" alt="CallDesk logo" />
+      </a>
+      <button class="nav-toggle" aria-label="Menu">&#9776;</button>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="features.html">Features</a>
+        <a href="services.html">Services</a>
+        <a class="active" href="contact.html">Contact Us</a>
+        <a class="btn btn-outline btn-sm" href="login.html">Login</a>
+        <a class="btn btn-sm" href="signup.html">Sign Up</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <h1>Contact Us</h1>
+      <p>Tell us about your call center and we will get back to you.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="form-card" style="margin-top:0">
+      <h2>Send a message</h2>
+      <div id="contactMsg" class="msg"></div>
+      <form id="contactForm" novalidate>
+        <div class="field"><label for="cname">Full name *</label><input id="cname" name="name" type="text" required /></div>
+        <div class="field"><label for="cemail">Email *</label><input id="cemail" name="email" type="email" required /></div>
+        <div class="field"><label for="cphone">Phone</label><input id="cphone" name="phone" type="tel" /></div>
+        <div class="field"><label for="ccompany">Company</label><input id="ccompany" name="company" type="text" /></div>
+        <div class="field"><label for="cmessage">Message *</label><textarea id="cmessage" name="message" required></textarea></div>
+        <button class="btn btn-block" type="submit">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-brand"><img src="images/logo.svg" alt="CallDesk logo" /></div>
+      <div class="footer-links">
+        <a href="index.html">Home</a><a href="about.html">About</a><a href="features.html">Features</a><a href="services.html">Services</a><a href="contact.html">Contact Us</a><a href="login.html">Login</a><a href="signup.html">Sign Up</a>
+      </div>
+      <div>&copy; <span id="year"></span> CallDesk. All rights reserved.</div>
+    </div>
+  </footer>
+  <script src="js/db.js"></script>
+  <script src="js/public.js"></script>
+</body>
+</html>
